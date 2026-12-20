@@ -1,10 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Web Portal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Web Portal — a Flask learning project by Abid Shaikh, MCA final-year student at Sanjivani University.">
+    <title>Student Web Portal | Abid Shaikh</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #e2e8f0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+        .card { max-width: 640px; width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(147,197,253,0.35); border-radius: 16px; padding: 40px 36px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
+        .badge { display: inline-block; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: #93c5fd; border: 1px solid rgba(147,197,253,0.5); border-radius: 999px; padding: 4px 14px; margin-bottom: 18px; }
+        h1 { font-size: 2.1rem; margin-bottom: 12px; color: #fff; }
+        p { line-height: 1.6; color: #cbd5e1; margin-bottom: 16px; }
+        .tech { margin: 22px 0; }
+        .tech span { display: inline-block; background: rgba(59,130,246,0.18); color: #bfdbfe; border-radius: 8px; padding: 5px 12px; margin: 3px; font-size: 0.9rem; }
+        .links a { display: inline-block; margin: 6px; padding: 10px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; background: #2563eb; color: #fff; }
+        .links a.secondary { background: transparent; border: 1px solid #60a5fa; color: #93c5fd; }
+        .note { font-size: 0.88rem; color: #94a3b8; margin-top: 20px; }
+    </style>
 </head>
 <body>
-    <h1>Student Management Portal</h1>
-    <p>Website Successfully Running 🚀</p>
+    <main class="card">
+        <span class="badge">Flask Learning Project</span>
+        <h1>Student Web Portal</h1>
+        <p>A minimal student portal landing page built with Flask by <strong>Abid Shaikh</strong>, MCA final-year student at Sanjivani University, while learning web deployment and CI/CD.</p>
+        <div class="tech"><span>Python</span><span>Flask</span><span>Gunicorn</span><span>HTML/CSS</span><span>GitHub Actions</span></div>
+        <div class="links">
+            <a href="https://github.com/shaikhabid2004-web/student-web-portal">View Source on GitHub</a>
+            <a class="secondary" href="https://shaikhabid2004-web.github.io/portfolio">My Portfolio</a>
+        </div>
+        <p class="note">Current version: landing page only. Student login, records and database features are planned future work.</p>
+    </main>
 </body>
 </html>
